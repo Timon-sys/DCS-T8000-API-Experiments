@@ -1,0 +1,322 @@
+U-Boot 2014.01-rc2-V1.1 (Nov 07 2017 - 15:17:37)
+rx5281 prid=0xdc02
+DRAM:  64 MiB @ 800 MHz
+Skipping flash_init
+Flash: 0 Bytes
+flash status is 0, 2, 0
+SF: Detected W25Q128FV with page size 256 Bytes, erase size 64 KiB, total 16 MiB
+Using default environment
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+no hw config header
+new_ethaddr = 00:00:00:00:00:00
+r8168#0
+no hw config header
+Press ESC to abort autoboot in 3 seconds## Booting kernel from Legacy Image at bc1e0000 ...
+get header OKimage_get_kernel check hcrc
+image_get_kernel print contents
+   Image Name:   linux_3.10
+   Created:      2017-11-07   7:17:28 UTC
+   Image Type:   MIPS Linux Kernel Image (uncompressed)
+   Data Size:    1662139 Bytes = 1.6 MiB
+   Load Address: 804d4960
+   Entry Point:  804d4960
+   Verifying Checksum ... OK
+   Loading Kernel Image ... OK
+Starting kernel ...
+Linux version 3.10.27 (jenkins@DMdssdFW1) (gcc version 4.8.5 20150209 (prerelease) (Realtek RSDK-4.8.5p1 Build 2278) ) #1 PREEMPT Tue Nov 7 15:11:16 CST 2017
+prom cpufreq = 500000000
+prom memsize = 67108864
+hw_ver: 0x1, hw_rev: 0x2, isp_ver: 0x0
+bootconsole [early0] enabled
+CPU revision is: 0000dc02
+Determined physical RAM map:
+ memory: 04000000 @ 00000000 (usable)
+Reserved contiguous memory at 0x4f3000
+Zone ranges:
+  Normal   [mem 0x00000000-0x03ffffff]
+Movable zone start for each node
+Early memory node ranges
+  node   0: [mem 0x00000000-0x03ffffff]
+icache: 32kB/32B, dcache: 16kB/32B, scache: 0kB/0B
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 16256
+Kernel command line: console=ttyS1,57600 root=/dev/mtdblock8 rts_hconf.hconf_mtd_idx=0 mtdparts=m25p80:256k(boot),128k(pib),1024k(userdata),128k(db),128k(log),128k(dbbackup),128k(logbackup),3072k(kernel),11264k(rootfs)
+PID hash table entries: 256 (order: -2, 1024 bytes)
+Dentry cache hash table entries: 8192 (order: 3, 32768 bytes)
+Inode-cache hash table entries: 4096 (order: 2, 16384 bytes)
+Memory: 48600k/65536k available (3844k kernel code, 16936k reserved, 888k data, 192k init, 0k highmem)
+SLUB: HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+Preemptible hierarchical RCU implementation.
+NR_IRQS:49
+Calibrating delay loop... 498.89 BogoMIPS (lpj=2494464)
+pid_max: default: 32768 minimum: 301
+Mount-cache hash table entries: 512
+pinctrl core: initialized pinctrl subsystem
+regulator-dummy: no parameters
+NET: Registered protocol family 16
+rtsxb2 registered with IRQs
+INFO: initializing USB host ...
+INFO: initializing spi host ...0
+spi platform id is 0
+INFO: initializing I2C master ...
+INFO: initializing DMA controller ...
+INFO: initializing SD controller ...
+INFO: initializing snd device ...
+snd resvd mem size : 1048576
+INFO: initializing pinctrl device ...
+pinctrl_platform pinctrl_platform: rtspc registered with IRQs
+INFO: initializing ethernet devices ...
+INFO: initializing dwc_otg devices ...
+INFO: initializing USB phy ...
+INFO: initializing ISP device ...
+isp resvd mem addr : 0x005f3000, size : 0xa00000
+ISP camera platform devices added
+INFO: initializing watchdog controller ...
+INFO: initializing PWM controller ...
+INFO: initializing crypto device ...
+INFO: initializing pmu device ...
+bio: create slab <bio-0> at 0
+rts_dmac rts_dmac: DesignWare DMA Controller, 1 channels
+INFO: realtek DMA engine inited
+SCSI subsystem initialized
+spic-platform spic-platform.0: master is unqueued, this is deprecated
+INFO:allocate spi master 0, 0
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+usbphy-platform usbphy-platform: Initialized Realtek IPCam USB Phy module
+Linux video capture interface: v2.00
+Advanced Linux Sound Architecture Driver Initialized.
+Bluetooth: Core ver 2.16
+NET: Registered protocol family 31
+Bluetooth: HCI device and connection manager initialized
+Bluetooth: HCI socket layer initialized
+Bluetooth: L2CAP socket layer initialized
+Bluetooth: SCO socket layer initialized
+NET: Registered protocol family 2
+TCP established hash table entries: 512 (order: 0, 4096 bytes)
+TCP bind hash table entries: 512 (order: -1, 2048 bytes)
+TCP: Hash tables configured (established 512 bind 512)
+TCP: reno registered
+UDP hash table entries: 256 (order: 0, 4096 bytes)
+UDP-Lite hash table entries: 256 (order: 0, 4096 bytes)
+NET: Registered protocol family 1
+RPC: Registered named UNIX socket transport module.
+RPC: Registered udp transport module.
+RPC: Registered tcp transport module.
+RPC: Registered tcp NFSv4.1 backchannel transport module.
+squashfs: version 4.0 (2009/01/31) Phillip Lougher
+NFS: Registering the id_resolver key type
+Key type id_resolver registered
+Key type id_legacy registered
+jffs2: version 2.2. (NAND) ?? 2001-2006 Red Hat, Inc.
+msgmni has been set to 94
+NET: Registered protocol family 38
+Block layer SCSI generic (bsg) driver version 0.4 loaded (major 253)
+io scheduler noop registered
+io scheduler deadline registered
+io scheduler cfq registered (default)
+Serial: 8250/16550 driver, 3 ports, IRQ sharing disabled
+serial8250: ttyS0 at MMIO 0x18810000 (irq = 6) is a 16550A
+console [ttyS1] enabled, bootconsole disabled
+console [ttyS1] enabled, bootconsole disabled
+serial8250: ttyS1 at MMIO 0x18810100 (irq = 6) is a 16550A
+serial8250: ttyS2 at MMIO 0x18810200 (irq = 6) is a 16550A
+dbg_iomem initialized!
+m25p80 spi0.0: unrecognized id mx25l12845e
+m25p80 spi0.0: found w25q128fv, expected m25p80
+m25p80 spi0.0: w25q128fv (16384 Kbytes)
+9 cmdlinepart partitions found on MTD device m25p80
+Creating 9 MTD partitions on "m25p80":
+0x000000000000-0x000000040000 : "boot"
+0x000000040000-0x000000060000 : "pib"
+0x000000060000-0x000000160000 : "userdata"
+0x000000160000-0x000000180000 : "db"
+0x000000180000-0x0000001a0000 : "log"
+0x0000001a0000-0x0000001c0000 : "dbbackup"
+0x0000001c0000-0x0000001e0000 : "logbackup"
+0x0000001e0000-0x0000004e0000 : "kernel"
+0x0000004e0000-0x000000fe0000 : "rootfs"
+invalid hconf_mtd_idx!
+hconf init failed
+rtl8168 Gigabit Ethernet driver 8.038.00-NAPI loaded
+rtl8168 rtl8168 (unregistered net_device): Get invalid MAC address from flash!
+eth%d: 0xb8400000, 00:00:00:00:00:00, IRQ 10
+PPP generic driver version 2.4.2
+PPP MPPE Compression module registered
+NET: Registered protocol family 24
+ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+ehci-rts: ehci-rts platform driver
+ehci-platform ehci-platform: EHCI Host Controller
+ehci-platform ehci-platform: new USB bus registered, assigned bus number 1
+ehci-platform ehci-platform: irq 11, io mem 0x18100000
+ehci-platform ehci-platform: USB 2.0 started, EHCI 1.00
+usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+usb usb1: Product: EHCI Host Controller
+usb usb1: Manufacturer: Linux 3.10.27 ehci_hcd
+usb usb1: SerialNumber: ehci-platform
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 1 port detected
+ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+ohci-platform ohci-platform: Generic Platform OHCI Controller
+ohci-platform ohci-platform: new USB bus registered, assigned bus number 2
+ohci-platform ohci-platform: irq 11, io mem 0x18180000
+usb usb2: New USB device found, idVendor=1d6b, idProduct=0001
+usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+usb usb2: Product: Generic Platform OHCI Controller
+usb usb2: Manufacturer: Linux 3.10.27 ohci_hcd
+usb usb2: SerialNumber: ohci-platform
+hub 2-0:1.0: USB hub found
+hub 2-0:1.0: 1 port detected
+dwc_otg: version 3.10b 20-MAY-2013
+Core Release: 3.10a
+Setting default values for core params
+WARN::dwc_otg_set_param_dev_tx_fifo_size:6354: Value is larger then power-on FIFO size
+WARN::dwc_otg_set_param_dev_tx_fifo_size:6354: Value is larger then power-on FIFO size
+Using Buffer DMA mode
+Periodic Transfer Interrupt Enhancement - disabled
+Multiprocessor Interrupt Enhancement - disabled
+OTG VER PARAM: 0, OTG VER FLAG: 0
+Shared Tx FIFO mode
+usbcore: registered new interface driver usb-storage
+g_mass_storage gadget: Mass Storage Function, version: 2009/09/11
+g_mass_storage gadget: Number of LUNs=1
+ lun0: LUN: removable file: (no medium)
+g_mass_storage gadget: Mass Storage Gadget, version: 2009/09/11
+g_mass_storage gadget: g_mass_storage ready
+usb device pull 1
+i2c /dev entries driver
+Unable to read RTP_REG_CHIP_VERSION reg
+rtp_mfd 0-0030: pre_init() failed: -140
+rtp_mfd: probe of 0-0030 failed with error -140
+Stopped watchdog timer
+timer margin: 8 sec
+nf_conntrack version 0.5.0 (759 buckets, 3036 max)
+ip_tables: (C) 2000-2006 Netfilter Core Team
+TCP: cubic registered
+NET: Registered protocol family 17
+Bluetooth: RFCOMM TTY layer initialized
+Bluetooth: RFCOMM socket layer initialized
+usb 1-1: new high-speed USB device number 2 using ehci-platform
+Bluetooth: RFCOMM ver 1.11
+Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+Bluetooth: BNEP filters: protocol multicast
+Bluetooth: BNEP socket layer initialized
+Key type dns_resolver registered
+ALSA device list:
+  No soundcards found.
+VFS: Mounted root (squashfs filesystem) readonly on device 31:8.
+Freeing unused kernel memory: 192K (804b0000 - 804e0000)
+usb 1-1: New USB device found, idVendor=0bda, idProduct=b720
+usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+usb 1-1: Product: 802.11n WLAN Adapter
+usb 1-1: Manufacturer: Realtek
+usb 1-1: SerialNumber: 00e04c000001
+init started: BusyBox v1.22.1 (2017-11-07 14:49:28 CST)
+starting pid 54, tty '': '/etc/rc.d/rcS start'
+mount: mounting none on /proc/bus/usb failed: No such file or directory
+rm: can't remove '/dev/mtd9': No such file or directory
+mknod: /dev/console: File exists
+soc-audio soc-audio.0: ASoC: machine RLX_INTERN_CARD should use snd_soc_register_card()
+soc-audio soc-audio.0:  rlx-codec-digital <-> pcm-platform mapping ok
+soc-audio soc-audio.0:  rlx-codec-analog <-> pcm-platform mapping ok
+pinctrl_platform pinctrl_platform: request() failed for pin 0
+pinctrl_platform pinctrl_platform: pin-0 (pinctrl-rts:0) status -16
+request GPIO failed
+sd-platform: probe of rts3901-sdhc failed with error -16
+rtscam:rtscam_soc_probe
+rtscam:rtscam_hx280_probe
+rtscam:hx280enc:HW at base <0x18060000> with ID <0x48314810>
+rtscam:rtscam_jpgenc_probe
+rtscam:rtstream_init
+rtscam:begin to load fw from isp.fw
+rtscam:Load firmware size : 131072.
+rtscam:Found ISP 1.006 device
+rtscam:video device <rts3901-isp> registered
+rtscam:rts3901-isp initialized
+Setup db... ok.
+Startting dbd... Password for 'root' changed
+ok.
+set the date to default:
+Tue Nov  7 00:00:00 UTC 2017
+No SD Device Path Exists.
+rc.sysinit start ok.
+============ normal mode ===============
+dbd(181) is already running.
+Startting tz_dst... ok.
+setsystz ok
+Startting watchDog... ok.
+Startting vcd... 
+vcd ok.
+Startting acd... 
+mic vol = 80
+acd ok.
+starting create_certificate...get server.pem... ok.
+sendCmd : 0
+Open /tmp/ap_list fail: No such file or directory
+main[280] Fail to get channel of [REDACTED] network
+configure : 
+ 			Wireless : essid: [REDACTED], encryp_method: AES, auth_method: WPA2PSK 
+ 			Network  : dhcp_enable: 1, hostname: DCS-T8000 
+Open /proc/sys/net/ipv6/conf/wlan0/autoconf fail: No such file or directory
+killall: rtspd: no process killed
+killall: udhcpc: no process killed
+killall: wifiAutoReconnect: no process killed
+sendCmd : 0
+sendCmd : 0
+/bin/sh: dibbler-client: not found
+killall: orthrus: no process killed
+killall: orthrusipv6: no process killed
+killall: pppd: no process killed
+killall: zcip: no process killed
+wlan1 MAC [[REDACTED]]
+19288 wpa_supplicant -B -c /tmp/wpa_supplicant.conf -i wlan0 -P /tmp/wpa_supplicant.pid
+rfkill: Cannot open RFKILL control device
+ioctl[SIOCSIWAP]: Operation not permitted
+udhcpc (v1.22.1) started
+/sbin/udhcpc.sh: line 1: /etc/rc.d/init.d/zcip.sh: not found
+Sending discover...
+Sending discover...
+Sending select for [REDACTED]...
+Lease of [REDACTED] obtained, lease time 864000
+ifdown: interface wlan1 not configured
+cat: can't open '/tmp/wifi-led.pid': No such file or directory
+sh: you need to specify whom to kill
+deleting routers
+route: ioctl 0x890c failed: No such process
+adding dns [REDACTED]
+start network services, ...
+Startting mDNSResponder... /etc/rc.d/init.d/mDNSResponder.sh: line 121: mdb: not found
+cat: can't open '/mydlink/version': No such file or directory
+/etc/rc.d/init.d/mDNSResponder.sh: line 121: mdb: not found
+cat: can't open '/mydlink/dcp_version': No such file or directory
+/etc/rc.d/init.d/mDNSResponder.sh: line 121: mdb: not found
+cat: can't open '/mydlink/m2m': No such file or directory
+ok.
+Startting orthrus... ok.
+Starting rtspd... ok.
+Startting lighttpd... ok.
+ln: /sbin/lighttpd_ssl: File exists
+Startting lighttpd_ssl... 
+use hardware ssl.
+Not Fount engine
+load ssl lib is done.
+ok.
+Startting ntpd... ok.
+Startting firewall...ok.
+/etc/rc.d/rcS: /etc/rc.d/rcS.d/S24network.sh: line 5: /etc/rc.d/init.d/network_services_ipv6.sh: not found
+Starting Apple Darwin Multicast DNS / DNS Service Discovery daemon: mdnsd.
+Nov 27 05:02:53 mDNSResponder: mDNSResponder (Engineering Build) (Nov  7 2017 15:25:50) starting
+Nov 27 05:02:53 mDNSResponder: mDNS_AddDNSServer: Lock not held! mDNS_busy (0) mDNS_reentrancy (0)
+Nov 27 05:02:53 mDNSResponder: WARNING: mdnsd continuing as root because user "nobody" does not exist
+ntpd(938 933) is already running.
+Startting db_analysis... ok.
+Startting firewall...ok.
+lighttpd(909 806) is already running.
+rtspd(714 686) is already running.
+rc.local start ok.
+starting pid 1049, tty '': '/bin/busybox getty -L ttyS1 57600 vt100'
+localhost login:
